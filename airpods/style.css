@@ -1,0 +1,639 @@
+*{
+    font-family: 'poppins',sans-serif;
+}
+
+img{
+    width: 200px;
+    color:beige;
+}
+nav{
+    display: flex;
+    width: 90%;
+    height: 50%;
+    position: relative;
+    justify-content: space-between;
+    text-align: center;
+    padding: 2px 80px;
+    background-color:gainsboro;
+    word-spacing: 7px;
+}
+nav ol{
+    display: flex;
+    list-style: none;
+    margin: auto 0;
+}
+nav ol li{
+    margin: 0 5px;
+    word-spacing: 15px;
+}
+nav ol li a {
+    font-size: 20px;
+    text-decoration: none;
+    text-transform: capitalize;
+    letter-spacing: 1 px;
+    padding: 10px 15px;
+    color: brown;
+    word-spacing: 50px;
+}
+nav ol li:hover a{
+    background: #fff;
+    color:grey ;
+}
+ nav .search_box{
+    display: flex;
+    margin:  30px;
+    height: 50px;
+    line-height: 300px;
+    width: 250px;
+    background color: white;
+     
+    border-radius: 8px;
+   
+    
+ }
+  nav h2{ 
+    color:rgba(76, 0, 130, 0.973);
+    font-style:oblique;
+    
+    
+  }
+  .login{
+    word-spacing: 30px;
+    border:2px solid #a52a2a;
+    border-radius: 5px;
+    font-size: 16px;
+  }
+  .dropdown{
+    display: flex;
+    justify-content: center;
+    margin-top: 4px;
+    list-style-type: none;
+    color: black;
+    font-weight: 10px;
+    
+}
+ .dropdown a{
+    display: block;
+    width: 100px;
+    height: 50px;
+    color: black;
+    font-weight: 350px;
+    padding: 10px 0;
+    font-size: 1.2rem;
+    text-decoration: none;
+    text-align: center;
+
+
+}
+ .dropdown a:hover{
+    background-color: skyblue;
+    text-decoration: dashed;
+ }
+ .scooty{
+    width: 500px;
+    height: 450px;
+    float: right;
+}
+.magic{
+    color:cornflowerblue;
+    font-size: 50px;
+}
+.airpods{
+    font-size: 40px;
+}
+.but{
+    width: 200px;
+    height: 80px;
+    background-color:cornflowerblue ;
+    color: black;
+    font-size: 30px;
+}
+.columns4{
+     float: left;
+
+    
+    padding: 50px;
+
+}
+.rows4{
+    content: "";
+    display: table;
+    clear: both;
+
+}
+.rows4 h2{
+    color:
+}
+.contai{
+    max-width: 400px;
+    margin: auto;
+    background-color: white;
+    padding: 15px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    display: table;
+}
+
+header h1 {
+    text-align: right;
+    font-size: 18px;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.productcard {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid #ddd;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    position: relative;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.icons {
+    display: table;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.material-icons {
+    color: #888;
+    cursor: pointer;
+}
+
+.buy-btn {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.details {
+    flex-grow: 1;
+    margin-left: 15px;
+}
+
+.offer {
+    font-size: 10px;
+    color: #28a745;
+    margin: 0;
+}
+
+.name {
+    font-size: 14px;
+    font-weight: bold;
+    margin: 5px 0;
+}
+
+.price {
+    font-size: 16px;
+    color: #dc3545;
+    margin: 0;
+}
+
+.image-placeholder {
+    width: 80px;
+    height: 80px;
+    background-color: #eee;
+    border-radius: 5px;
+    /* In a real scenario, use an img tag and background-image for specific products */
+}
+
+.favorite {
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    color: red;
+}
+.spe{
+    color: #28a745;
+}
+.sp{
+    font-size: 30px;
+}
+.border{
+    border: 3px dashed black;
+    border-style:groove;
+    border height: 500px;
+    background color: grey;
+}
+.abc{
+     width: 100%;
+    padding: 3px;
+    border: 1px;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+.def{
+    width: 200%;
+    font-weight:900;
+    background-color: aqua;
+    height: 100%;
+    font-size: large;
+}
+.nivi{
+     display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 20px;
+    border: 1px;
+    border-radius: 8px;
+}
+.dhi{
+     width: 100%;
+    padding: 18px;
+    border: 1px;
+    border-radius: 4px;
+    box-sizing: border-box;
+
+}
+.nesh{
+     width: 200%;
+    font-weight:400;
+    background-color: aqua;
+    height: 200%;
+    font-size: large;
+}
+footer{
+    background-color:#007bff;
+    color: white;
+}
+ 
+.pic9{
+    width: 1500px;
+    height: 500px;
+}
+.product-card{
+    display: grid;
+    
+}
+.con {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    justify-content: center;
+    max-width: 1500px;
+    margin: 0 auto;
+  
+    
+}
+
+.product-card {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 35px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    
+      border-style: dotted;
+
+}
+
+.offer-badge {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background-color: #ff0000;
+    color: #fff;
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: bold;
+}
+.product-img img {
+    max-width: 100%;
+    height: auto;
+    margin-top: 30px; /* Space for the badge */
+}
+
+.product-name {
+    font-size: 1.2em;
+    margin: 10px 0;
+    color: #333;
+}
+
+.price {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #000;
+}
+
+.actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15px;
+}
+
+.buy-now {
+    background-color:#007bff;
+    color: #fff;
+    border: none;
+    padding: 20px 50px;
+    border-radius: 15px;
+    cursor: pointer;
+    font-size: 1em;
+    flex-grow: 10;
+    margin-right: 10px;
+}
+
+.buy-now:hover {
+    opacity: 0.9;
+}
+
+.fa-heart, .fa-cart-plus {
+    cursor: pointer;
+    color:black;
+    font-size: 1.8em;
+    
+}
+
+.fa-heart:hover, .fa-cart-plus:hover {
+    color: #ff0000;
+}
+.fool{
+    font-size: 30px;
+}
+.pic17{
+    width: 800px;
+    height: 400px;
+    float: right;
+}
+.gal h2{
+    float: left;
+}
+.gal p{
+    float: left;
+}
+.pic18{
+    width: 600px;
+    height: 500px;
+    float:inline-start;
+}
+.lifestyle p{
+    float: right;
+    font-size: 35px;
+
+}
+.gallery{
+    width: 1500px;
+    height: 400px;
+}
+
+.cons {
+   width: 500px;
+    margin: auto;
+    background-color: white;
+    padding: 2px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+header h1 {
+    text-align: right;
+    font-size: 18px;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+
+.cons {
+    max-width: 400px;
+    margin: auto;
+    background-color: white;
+    padding: 15px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+header h1 {
+    text-align: right;
+    font-size: 18px;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.pros {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid #ddd;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    position: relative;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.icos {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.material-icos {
+    color: #888;
+    cursor: pointer;
+}
+
+.buy-bottn {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.det {
+    flex-grow: 1;
+    margin-left: 15px;
+}
+
+.off {
+    font-size: 10px;
+    color: #28a745;
+    margin: 0;
+}
+
+.nam {
+    font-size: 14px;
+    font-weight: bold;
+    margin: 5px 0;
+}
+
+.pri {
+    font-size: 16px;
+    color: #dc3545;
+    margin: 0;
+}
+
+.images {
+    width: 80px;
+    height: 80px;
+    background-color: #eee;
+    border-radius: 5px;
+    /* In a real scenario, use an img tag and background-image for specific products */
+}
+
+.favo{
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+}
+.blogp{
+    font-size: 35px;
+
+}
+.pic21{
+    width: 500px;
+    height: 400px;
+}
+.pic22{
+    width:500px;
+    height: 500px;
+    float: right;
+}
+.a1{
+    font-size: 35px;
+    float: left;
+}
+.a2{
+    float: right;
+    font-size: 20px;
+}
+.a6{
+    float:inherit;
+}
+.a7{
+    float: inline-end;
+}
+.pic31{
+    width: 1500px;
+    height: 400px;
+}
+.a8{
+    font-size: 35px;
+    font-style:oblique;
+}
+.eavy {
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: #fff;
+    padding: 40px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    /* Adjust padding for the look in the image */
+}
+
+
+.contactsections {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+.supportinfo {
+    flex: 2;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.followus {
+    flex: 1;
+}
+.sociallinks a {
+    color: #000;
+    text-decoration: none;
+    margin-right: 5px;
+}
+
+.formsection {
+    margin-top: 20px;
+}
+
+.contactform {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.formgroup {
+    display: flex;
+    flex-direction: column;
+}
+
+.messagegroup {
+    grid-column: 1 / 3; /* Span across both columns */
+}
+
+label {
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #555;
+}
+
+input,
+input[type="email"],
+textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 0; /* To match the sharp corners in the image */
+    background-color: #f9f9f9;
+}
+
+input:focus, textarea:focus {
+    outline: none;
+    border-color: #000;
+}
+
+.send-btn {
+    grid-column: 1 / 3; /* Span across both columns */
+    background-color: #007bff; /* Example blue color */
+    color: white;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 10px;
+    border-radius: 0;
+    text-transform: uppercase;
+}
+
+.send-btn:hover {
+    background-color: #0056b3;
+}
+
+/* Basic responsiveness for smaller screens, matching the image orientation */
+@media (max-width: 768px) {
+    .contactsections {
+        flex-direction: column;
+    }
+    
+    .contactform {
+        grid-template-columns: 1fr;
+    }
+
+    .messagegroup, .send-btn {
+        grid-column: 1 / 2;
+    }
+}
+.a9{
+    font-size: 25px;
+    font-weight: 500;
+}
+.pic32{
+    width: 1400px;
+    height: 300px;
+}

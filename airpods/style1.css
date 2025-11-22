@@ -1,0 +1,86 @@
+
+.cons {
+    max-width: 400px;
+    margin: auto;
+    background-color: white;
+    padding: 15px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+header h1 {
+    text-align: right;
+    font-size: 18px;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.pros {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid #ddd;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    position: relative;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.icos {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.material-icos {
+    color: #888;
+    cursor: pointer;
+}
+
+.buy-bottn {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.det {
+    flex-grow: 1;
+    margin-left: 15px;
+}
+
+.off {
+    font-size: 10px;
+    color: #28a745;
+    margin: 0;
+}
+
+.nam {
+    font-size: 14px;
+    font-weight: bold;
+    margin: 5px 0;
+}
+
+.pri {
+    font-size: 16px;
+    color: #dc3545;
+    margin: 0;
+}
+
+.images {
+    width: 80px;
+    height: 80px;
+    background-color: #eee;
+    border-radius: 5px;
+    /* In a real scenario, use an img tag and background-image for specific products */
+}
+
+.favo{
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+}
